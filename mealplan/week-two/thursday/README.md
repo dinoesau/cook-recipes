@@ -11,10 +11,10 @@ Bizcocho de avena exprés (*Baked Oats*): plátano triturado + huevo + harina de
 
 ## Almuerzo - trabajo, tupper chico frío/micro
 
-Yogur natural + cacahuate + fruta + egg bite.
+Yogur natural + linaza/chía + fruta + egg bite.
 
-* Ella: 150 g yogur + 15 g cacahuate + 1/2 manzana + 1 [egg-bites-queso-clasicos](../../../recipes/lego-meals/egg-bites-queso-clasicos/README.md). ~18 g prot | 6 g fibra
-* Él: 200 g yogur + 25 g cacahuate + 1 manzana + 2 bites. ~26 g prot | 8 g fibra
+* Ella: 150 g yogur + 1 cda linaza/chía + fruta + 1 [egg-bites-queso-clasicos](../../../recipes/lego-meals/egg-bites-queso-clasicos/README.md). ~18 g prot | 6 g fibra
+* Él: 200 g yogur + 1.5 cda linaza/chía + fruta + 2 bites. ~26 g prot | 8 g fibra
 
 ## Comida - trabajo, tupper grande micro
 

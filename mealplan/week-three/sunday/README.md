@@ -4,18 +4,18 @@ Total aprox (1.6 g/kg): Ella ~80 g prot, ~43 g fibra | Él ~112 g prot, ~53 g fi
 
 ## Desayuno - casa, 2 min (micro 90 s + tostador)
 
-Egg bites de requesón de batch (90 s en microondas) + pan integral tostado con crema de cacahuate y chía encima.
+Egg bites de batch (90 s en microondas) + pan integral tostado con *whipped cottage/yogur* y chía encima.
 Bites: [egg-bites-cottage-pavo](../../../recipes/lego-meals/egg-bites-cottage-pavo/README.md).
 
-* Ella: 2 egg bites + 1 rebanada pan integral tostado con 15 g crema de cacahuate + 1 cda chía + 1/2 fruta. ~19 g prot | 9 g fibra
-* Él: 3 egg bites + 2 rebanadas pan integral tostado con 25 g crema de cacahuate + 1 cda chía + 1 fruta. ~28 g prot | 12 g fibra
+* Ella: 2 egg bites + 1 rebanada pan integral tostado con 30 g whipped cottage/yogur + 1 cda chía + 1/2 fruta. ~19 g prot | 9 g fibra
+* Él: 3 egg bites + 2 rebanadas pan integral tostado con 45 g whipped cottage/yogur + 1 cda chía + 1 fruta. ~28 g prot | 12 g fibra
 
 ## Almuerzo - casa, ligero frío
 
-Yogur natural + fruta + 1 huevo duro de batch + cacahuate.
+Yogur natural + fruta + 1 huevo duro de batch + linaza/chía.
 
-* Ella: 120 g yogur + 1 huevo duro + 1 manzana + 15 g cacahuate. ~16 g prot | 6 g fibra
-* Él: 150 g yogur + 2 huevos duros + 1 manzana + 20 g cacahuate. ~23 g prot | 8 g fibra
+* Ella: 120 g yogur + 1 huevo duro + fruta + 1 cda linaza/chía. ~16 g prot | 6 g fibra
+* Él: 150 g yogur + 2 huevos duros + fruta + 1.5 cda linaza/chía. ~23 g prot | 8 g fibra
 
 ## Comida - casa, Instant Pot 30 min
 

@@ -18,8 +18,8 @@ Basado en [UTENSILIOS.md](../../UTENSILIOS.md): Instant Pot Pro (115-118 °C), N
 4. **Batch Quincenal de Desayunos y Almuerzos Upgrades (en paralelo mientras corre la Instant Pot):**
    * Licúa 1.5 kg de avena en seco (30 s) para tener tu bote mensual de **harina de avena**.
    * **Sheet-Pan Pancakes Quincenales (Horno de convección 180 °C, 14 min — cero sartén):** Vierte tanda doble de [pancakes-proteicos-avena-requeson](../../recipes/lego-meals/pancakes-proteicos-avena-requeson/README.md) en charola con papel encerado, hornea 14 min, corta en cuadros y congela para Semanas 1 y 2.
-   * **14 Huevos Duros al Vapor en Estufa (11 min, sin esperar a la Instant Pot):** Marina 6 pelados en frasco con soya, agua, vinagre y ajo (**Huevos *Ajitsuke***) y deja el resto para **Toast de huevo con chía** + 12 [egg-bites-queso-clasicos](../../recipes/lego-meals/egg-bites-queso-clasicos/README.md).
-   * **Whipped Requesón (30 s en licuadora):** Licúa el requesón con toque de yogur/leche y divídelo en 2 salseros: **Chipotle-Limón** y **Tzatziki-Hierbas** + tanda de [granola-casera-airfryer](../../recipes/lego-meals/granola-casera-airfryer/README.md).
+   * **Solo 6 Huevos Duros al Vapor en Estufa (11 min — tope semanal 15 huevos):** Reserva 4 para el **Toast de huevo con chía** del martes y marina 2 pelados en frasco con soya, agua, vinagre y ajo (**Huevos *Ajitsuke*** para el miércoles). Los demás almuerzos usan **salpicón/tostadas de pollo frío**, **Whipped Cottage-Garbanzo** y **yogur con granola/semillas** (0 egg bites).
+   * **Whipped Cottage-Garbanzo (30 s en licuadora):** Licúa el queso cottage con yogur y garbanzo cocido y divídelo en 2 salseros: **Chipotle-Limón** y **Tzatziki-Hierbas** + tanda de [granola-casera-airfryer](../../recipes/lego-meals/granola-casera-airfryer/README.md).
 
 **Miércoles 35 min refill (`Air Fryer Roast → Instant Pot`):**
 * **Maillard en Air Fryer (8 min a 204 °C):** Asa tomatillos, chiles verdes, cebolla y ajo en la Ninja Air Fryer mientras cortas el cerdo, luego pásalos a la Instant Pot para [chile-verde-cerdo](../../recipes/instant-pot/chile-verde-cerdo/README.md) (600 g cerdo magro, terminado con 1 cdta de soya/vinagre al abrir) + salsa de [enchiladas-pollo](../../recipes/instant-pot/enchiladas-pollo/README.md).
@@ -32,7 +32,7 @@ Basado en [UTENSILIOS.md](../../UTENSILIOS.md): Instant Pot Pro (115-118 °C), N
 * [Wednesday](wednesday/README.md) — desayuno **sheet-pan pancakes de harina de avena congelados (2 min)** | almuerzo **huevo marinado *Ajitsuke* + yogur** | comida **bowl birria + papa y frijol** | cena **tuna melt extendido 50/50 con garbanzo machacado**
 * [Thursday](thursday/README.md) — desayuno **parfait de yogur, granola y frutos rojos tibios al micro (2 min)** | almuerzo **huevo *Ajitsuke* + whipped requesón tzatziki** | comida **chile verde de cerdo (Air Fryer Roast) + 50/50 arroz cilantro-limón y frijol** | cena **enchiladas de pollo gratinadas**
 * [Friday](friday/README.md) — desayuno **bizcocho de avena con plátano y chispas de chocolate (5 min horno/Air Fryer)** | almuerzo yogur+bites | comida **pasta con boloñesa umami de lentejas y carne** | cena **chilaquiles rápidos en Air Fryer con huevo y frijol**
-* [Saturday](saturday/README.md) — desayuno **licuado proteico plátano-avena-cacahuate (1 min)** | almuerzo tostadas de pollo frío | comida **ragú boloñesa umami sobre arroz RS3** | cena **tacos de chile verde de cerdo + nopal**
+* [Saturday](saturday/README.md) — desayuno **licuado proteico plátano-avena-linaza (1 min)** | almuerzo tostadas de pollo frío | comida **ragú boloñesa umami sobre arroz RS3** | cena **tacos de chile verde de cerdo + nopal**
 * [Sunday](sunday/README.md) — desayuno **toast de huevo con chía o parfait de frutos rojos (2 min)** | almuerzo yogur+huevo *Ajitsuke* | comida **ajiaco colombiano de pollo y papa en Instant Pot (con caldo gelatinoso casero)** | cena egg bites + batch
 
-Ver [Shopping global (~$3,853 MXN/mes)](../shopping.md).
+Ver [Shopping global Walmart.com.mx ($2,985.90 MXN/mes)](../shopping.md).

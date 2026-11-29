@@ -11,10 +11,10 @@ Toast de huevo cocido triturado y semillas de chía: pan integral tostado + huev
 
 ## Almuerzo - trabajo, tupper frío
 
-*Whipped Requesón* Chipotle-Limón (requesón licuado 30 s el domingo con toque de leche/yogur, chipotle y limón) + fruta + cacahuate.
+*Whipped Requesón/Cottage* Chipotle-Limón (licuado 30 s el domingo con toque de leche/yogur, chipotle y limón) + bastones de zanahoria/fruta + semillas de chía/linaza.
 
-* Ella: 100 g whipped requesón + 1 manzana + 15 g cacahuate. ~17 g prot | 6 g fibra
-* Él: 140 g whipped requesón + 1 manzana + 25 g cacahuate. ~24 g prot | 8 g fibra
+* Ella: 100 g whipped requesón + zanahoria/fruta + 1 cda chía/linaza. ~17 g prot | 6 g fibra
+* Él: 140 g whipped requesón + zanahoria/fruta + 1.5 cda chía/linaza. ~24 g prot | 8 g fibra
 
 ## Comida - trabajo, tupper micro
 

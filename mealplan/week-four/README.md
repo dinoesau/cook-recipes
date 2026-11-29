@@ -10,7 +10,7 @@ Meta diaria (1.6 g/kg): **Ella ~80-85 g prot / 42-48 g fibra | Él ~112-118 g pr
 2. **Egg-Roll Bowl Asiático + Aceite de Jengibre y Cebollín (Sartén en paralelo):** Sartén grande de [egg-roll-bowl-pavo](../../recipes/lego-meals/egg-roll-bowl-pavo/README.md) usando **700 g cerdo magro molido + 1.5 kg repollo y zanahoria rallada + jengibre, ajo y salsa de soya**, más 1 frasco rápido de [aceite-jengibre-cebollin](../../recipes/lego-meals/aceite-jengibre-cebollin/README.md) para los salseros de oficina.
 3. **Arrocera:** 4 tazas arroz blanco cocido en caldo de pollo (refrigerar 24 h para almidón resistente RS3 y para saltear el *yakimeshi* del lunes con **schmaltz / grasa de pollo**).
 4. **Granola Casera + Hashbrowns (Air Fryer):** Tanda [granola-casera-airfryer](../../recipes/lego-meals/granola-casera-airfryer/README.md) + tanda [hashbrown-papa-molde](../../recipes/lego-meals/hashbrown-papa-molde/README.md) con cáscara (los **Sheet-Pan Pancakes** ya están listos en el congelador desde la Semana 3).
-5. **Smoothie Cubos + Huevos *Ajitsuke* + Whipped Requesón:** Licuar y congelar [cubos-smoothie-proteina](../../recipes/lego-meals/cubos-smoothie-proteina/README.md) + cocer 14 huevos duros al vapor en estufa (11 min; marinar 6 como **Huevos *Ajitsuke*** en soya-ajo y reservar el resto para **Toast de huevo con chía**) + **Whipped Requesón** (Chipotle-Limón y Tzatziki).
+5. **Smoothie Cubos + 6 Huevos Duros + Whipped Cottage-Garbanzo:** Licuar y congelar [cubos-smoothie-proteina](../../recipes/lego-meals/cubos-smoothie-proteina/README.md) + cocer **solo 6 huevos duros** al vapor en estufa (11 min — tope semanal 15 huevos: 4 para **Toast de huevo con chía** del martes y 2 marinados como **Huevos *Ajitsuke*** en soya-ajo) + **Whipped Cottage-Garbanzo** (Chipotle-Limón y Tzatziki).
 
 **Miércoles 25 min refill ligero (El estofado ya está listo desde el domingo):**
 Arrocera 2 tazas arroz aromático (*Jeera* / jazmín) + [pollo-curry-rojo-coco](../../recipes/lego-meals/pollo-curry-rojo-coco/README.md) (1 kg pollo + garbanzo cocido de la tanda quincenal + [cubos-curry-aromatico](../../recipes/lego-meals/cubos-curry-aromatico/README.md)).
@@ -25,4 +25,4 @@ Arrocera 2 tazas arroz aromático (*Jeera* / jazmín) + [pollo-curry-rojo-coco](
 * [Saturday](saturday/README.md) — desayuno **licuado de cubos smoothie con leche y avena (1 min)** | almuerzo yogur+granola | comida **pollo al ajillo y limón a la plancha + 50/50 arroz cilantro-limón y frijol** | cena **burgers/tostadas de cakes de atún-garbanzo con hashbrown y ensalada**
 * [Sunday](sunday/README.md) — desayuno **parfait de frutos rojos o toast de huevo con chía (2 min)** | almuerzo yogur + huevo *Ajitsuke* | comida **sopa minestrone italiana en caldo gelatinoso de pollo con frijol/garbanzo, pasta, verdura y pollo** | cena minestrone + batch mes siguiente
 
-Ver [Shopping global (~$3,853 MXN/mes)](../shopping.md).
+Ver [Shopping global Walmart.com.mx ($2,985.90 MXN/mes)](../shopping.md).

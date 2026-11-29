@@ -12,10 +12,10 @@ Base: [pancakes-proteicos-avena-requeson](../../../recipes/lego-meals/pancakes-p
 
 ## Almuerzo - trabajo, tupper frío
 
-Yogur natural + fruta + cacahuate + 1 **Huevo marinado *Ajitsuke*** (en soya-ajo-vinagre) de batch.
+Yogur natural + fruta + chía/linaza + 1 **Huevo marinado *Ajitsuke*** (en soya-ajo-vinagre) de batch.
 
-* Ella: 120 g yogur + 1 huevo *Ajitsuke* + 1 manzana + 15 g cacahuate. ~16 g prot | 6 g fibra
-* Él: 150 g yogur + 2 huevos *Ajitsuke* + 1 manzana + 20 g cacahuate. ~23 g prot | 8 g fibra
+* Ella: 120 g yogur + 1 huevo *Ajitsuke* + fruta + 1 cda chía/linaza. ~16 g prot | 6 g fibra
+* Él: 150 g yogur + 2 huevos *Ajitsuke* + fruta + 1.5 cda chía/linaza. ~23 g prot | 8 g fibra
 
 ## Comida - trabajo, tupper micro
 

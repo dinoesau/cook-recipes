@@ -7,8 +7,8 @@ Total aprox (1.6 g/kg): Ella ~80 g prot, ~43 g fibra | Él ~112 g prot, ~53 g fi
 Pudín overnight cremoso de chía, arroz/avena, leche, yogur, canela y fruta.
 Adapta [arroz-coco-chia-moras](../../../recipes/lego-meals/arroz-coco-chia-moras/README.md).
 
-* Ella: 1/2 taza arroz cocido + 30 g avena + 150 ml leche + 100 g yogur + 1 cda chía + 15 g cacahuate + 1/2 fruta. ~19 g prot | 10 g fibra
-* Él: 3/4 taza arroz + 45 g avena + 200 ml leche + 150 g yogur + 1 cda chía + 25 g cacahuate + 1 fruta. ~27 g prot | 13 g fibra
+* Ella: 1/2 taza arroz cocido + 35 g avena + 150 ml leche + 100 g yogur + 1 cda chía + 1 cda linaza + 1/2 fruta. ~19 g prot | 10 g fibra
+* Él: 3/4 taza arroz + 50 g avena + 200 ml leche + 150 g yogur + 1 cda chía + 1.5 cda linaza + 1 fruta. ~27 g prot | 13 g fibra
 
 ## Almuerzo - casa, ligero
 

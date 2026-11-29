@@ -4,10 +4,10 @@ Total aprox (1.6 g/kg): Ella ~83 g prot, ~44 g fibra | Él ~115 g prot, ~55 g fi
 
 ## Desayuno - casa, 1 min (licuadora)
 
-Licuado proteico de plátano, avena, leche, yogur, crema de cacahuate y linaza.
+Licuado proteico de plátano, harina de avena, leche, yogur, linaza, chía y canela.
 
-* Ella: 250 ml leche + 80 g yogur + 45 g avena + 20 g crema de cacahuate + 1 cda linaza + 1/2 plátano. ~20 g prot | 10 g fibra
-* Él: 350 ml leche + 120 g yogur + 65 g avena + 35 g crema de cacahuate + 1 cda linaza + 1 plátano. ~28 g prot | 13 g fibra
+* Ella: 250 ml leche + 100 g yogur + 50 g harina de avena + 1 cda linaza + 1 cdta chía + 1/2 plátano. ~20 g prot | 10 g fibra
+* Él: 350 ml leche + 150 g yogur + 70 g harina de avena + 1.5 cda linaza + 1 cda chía + 1 plátano. ~28 g prot | 13 g fibra
 
 ## Almuerzo - casa o fuera, frío
 

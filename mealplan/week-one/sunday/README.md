@@ -8,15 +8,15 @@ Hoy comida reconfortante en Instant Pot + batch de 90 min para semana 2.
 
 Parfait de yogur y frutos rojos tibios al microondas con granola (o Toast de huevo cocido triturado con chía).
 
-* Ella: 150 g yogur + 45 g granola + 70 g frutos rojos al micro 45 s + 1 cda chía + 15 g cacahuate. ~19 g prot | 10 g fibra
-* Él: 200 g yogur + 65 g granola + 100 g frutos rojos al micro 45 s + 1 cda chía + 25 g cacahuate. ~27 g prot | 13 g fibra
+* Ella: 150 g yogur + 45 g granola + 70 g fresas congeladas al micro 45 s + 1 cda chía + 1 cda linaza. ~19 g prot | 10 g fibra
+* Él: 200 g yogur + 65 g granola + 100 g fresas congeladas al micro 45 s + 1 cda chía + 1.5 cda linaza. ~27 g prot | 13 g fibra
 
 ## Almuerzo - tupper frío
 
-Yogur natural + fruta + 1 **Huevo marinado *Ajitsuke*** de batch + cacahuate.
+Yogur natural + fruta + 1 **Huevo marinado *Ajitsuke*** de batch + chía/linaza.
 
-* Ella: 120 g yogur + 1 huevo *Ajitsuke* + fruta + 15 g cacahuate. ~16 g prot | 6 g fibra
-* Él: 150 g yogur + 2 huevos *Ajitsuke* + fruta + 20 g cacahuate. ~23 g prot | 8 g fibra
+* Ella: 120 g yogur + 1 huevo *Ajitsuke* + fruta + 1 cda chía/linaza. ~16 g prot | 6 g fibra
+* Él: 150 g yogur + 2 huevos *Ajitsuke* + fruta + 1.5 cda chía/linaza. ~23 g prot | 8 g fibra
 
 ## Comida - casa, Instant Pot 20 min
 

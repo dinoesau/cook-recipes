@@ -11,11 +11,11 @@ Toast de huevo cocido triturado y semillas de chía: pan integral tostado + huev
 
 ## Almuerzo - trabajo, tupper chico frío
 
-Yogur natural + energy balls + fruta.
-Balls: [energy-balls-cacahuate-proteina](../../../recipes/lego-meals/energy-balls-cacahuate-proteina/README.md).
+Yogur natural + cookie bites de cottage y avena + fruta.
+Bites: [bites-masa-galleta-proteina](../../../recipes/lego-meals/bites-masa-galleta-proteina/README.md).
 
-* Ella: 150 g yogur + 1/2 manzana + 1.5 balls. ~18 g prot | 6 g fibra
-* Él: 200 g yogur + 1 manzana + 2 balls. ~25 g prot | 8 g fibra
+* Ella: 150 g yogur + fruta + 1.5 bites. ~18 g prot | 6 g fibra
+* Él: 200 g yogur + fruta + 2 bites. ~25 g prot | 8 g fibra
 
 ## Comida - trabajo, tupper grande micro
 

@@ -12,11 +12,11 @@ Base: [pancakes-proteicos-avena-requeson](../../../recipes/lego-meals/pancakes-p
 
 ## Almuerzo - trabajo, tupper chico frío/micro
 
-Yogur natural + cacahuate + egg bites.
+Yogur natural + linaza/chía + egg bites.
 Bites: [egg-bites-queso-clasicos](../../../recipes/lego-meals/egg-bites-queso-clasicos/README.md).
 
-* Ella: 150 g yogur + 1/2 plátano + 15 g cacahuate + 1 bite. ~18 g prot | 5 g fibra
-* Él: 200 g yogur + 1 plátano + 25 g cacahuate + 2 bites. ~26 g prot | 7 g fibra
+* Ella: 150 g yogur + 1/2 plátano + 1 cda linaza/chía + 1 bite. ~18 g prot | 5 g fibra
+* Él: 200 g yogur + 1 plátano + 1.5 cda linaza/chía + 2 bites. ~26 g prot | 7 g fibra
 
 ## Comida - trabajo, tupper grande micro
 

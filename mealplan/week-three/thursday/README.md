@@ -12,11 +12,11 @@ Base: [pancakes-proteicos-avena-requeson](../../../recipes/lego-meals/pancakes-p
 
 ## Almuerzo - trabajo, tupper chico frío/micro
 
-*Whipped Requesón* Tzatziki-Hierbas + **Huevo marinado *Ajitsuke*** de batch + energy ball.
-Balls: [energy-balls-cacahuate-proteina](../../../recipes/lego-meals/energy-balls-cacahuate-proteina/README.md).
+*Whipped Requesón/Cottage* Tzatziki-Hierbas + **Huevo marinado *Ajitsuke*** de batch + cookie bite de cottage-avena.
+Bites: [bites-masa-galleta-proteina](../../../recipes/lego-meals/bites-masa-galleta-proteina/README.md).
 
-* Ella: 70 g whipped requesón + 1 huevo *Ajitsuke* + 1 ball + pepino. ~18 g prot | 5 g fibra
-* Él: 100 g whipped requesón + 2 huevos *Ajitsuke* + 1 ball + pepino. ~26 g prot | 7 g fibra
+* Ella: 70 g whipped requesón + 1 huevo *Ajitsuke* + 1 bite + verdura. ~18 g prot | 5 g fibra
+* Él: 100 g whipped requesón + 2 huevos *Ajitsuke* + 1 bite + verdura. ~26 g prot | 7 g fibra
 
 ## Comida - trabajo, tupper grande micro
 

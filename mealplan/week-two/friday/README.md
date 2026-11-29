@@ -4,11 +4,11 @@ Total aprox (1.6 g/kg): Ella ~82 g prot, ~45 g fibra | Él ~114 g prot, ~56 g fi
 
 ## Desayuno - casa, 0 min (listo en refri)
 
-Overnight Oats manzana-canela con leche, yogur, linaza y cacahuate.
+Overnight Oats manzana-canela con leche, yogur, linaza y chía.
 Base: [avena-manzana-canela](../../../recipes/lego-meals/avena-manzana-canela/README.md).
 
-* Ella: 50 g avena + 150 ml leche + 100 g yogur + 1 cda linaza + 1/2 manzana + 15 g cacahuate. ~19 g prot | 10 g fibra
-* Él: 75 g avena + 200 ml leche + 150 g yogur + 1 cda linaza + 1 manzana + 25 g cacahuate. ~27 g prot | 13 g fibra
+* Ella: 50 g avena + 150 ml leche + 100 g yogur + 1 cda linaza + 1 cdta chía + fruta/canela. ~19 g prot | 10 g fibra
+* Él: 75 g avena + 200 ml leche + 150 g yogur + 1.5 cda linaza + 1 cda chía + fruta/canela. ~27 g prot | 13 g fibra
 
 ## Almuerzo - trabajo, tupper chico frío
 

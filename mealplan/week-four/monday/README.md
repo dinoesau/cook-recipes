@@ -6,15 +6,15 @@ Total aprox (1.6 g/kg): Ella ~82 g prot, ~45 g fibra | Él ~114 g prot, ~56 g fi
 
 Parfait de yogur y frutos rojos: mete los frutos rojos congelados 45-60 s al microondas hasta que suelten jugo tipo mermelada tibia, arma capas de yogur, [granola-casera-airfryer](../../../recipes/lego-meals/granola-casera-airfryer/README.md) y chía, y corona con los frutos rojos.
 
-* Ella: 150 g yogur + 45 g granola casera + 70 g frutos rojos tibios + 15 g cacahuate + 1 cda chía. ~19 g prot | 10 g fibra
-* Él: 200 g yogur + 65 g granola casera + 100 g frutos rojos tibios + 25 g cacahuate + 1 cda chía. ~27 g prot | 13 g fibra
+* Ella: 150 g yogur + 45 g granola casera + 70 g fresas tibias + 1 cda linaza + 1 cda chía. ~19 g prot | 10 g fibra
+* Él: 200 g yogur + 65 g granola casera + 100 g fresas tibias + 1.5 cda linaza + 1 cda chía. ~27 g prot | 13 g fibra
 
 ## Almuerzo - trabajo, tupper chico frío
 
-**Huevos marinados *Ajitsuke*** (en soya-ajo-vinagre) de batch + yogur natural + pepita/cacahuate.
+**Huevos marinados *Ajitsuke*** (en soya-ajo-vinagre) de batch + yogur natural + chía/linaza.
 
-* Ella: 2 huevos *Ajitsuke* + 100 g yogur + 15 g pepita/cacahuate. ~20 g prot | 4 g fibra
-* Él: 2 huevos *Ajitsuke* + 150 g yogur + 25 g pepita/cacahuate. ~26 g prot | 6 g fibra
+* Ella: 2 huevos *Ajitsuke* + 100 g yogur + 1 cda chía/linaza. ~20 g prot | 4 g fibra
+* Él: 2 huevos *Ajitsuke* + 150 g yogur + 1.5 cda chía/linaza. ~26 g prot | 6 g fibra
 
 ## Comida - trabajo, tupper grande micro
 

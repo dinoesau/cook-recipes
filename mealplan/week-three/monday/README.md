@@ -11,11 +11,11 @@ Parfait de yogur y frutos rojos: mete los frutos rojos congelados 45-60 s al mic
 
 ## Almuerzo - trabajo, tupper chico frío/micro
 
-Yogur natural + energy balls.
-Balls: [energy-balls-cacahuate-proteina](../../../recipes/lego-meals/energy-balls-cacahuate-proteina/README.md).
+Yogur natural + cookie bites de cottage y avena (0% cacahuate).
+Bites: [bites-masa-galleta-proteina](../../../recipes/lego-meals/bites-masa-galleta-proteina/README.md).
 
-* Ella: 150 g yogur + 1/2 plátano + 1.5 balls. ~18 g prot | 6 g fibra
-* Él: 200 g yogur + 1 plátano + 2 balls. ~25 g prot | 8 g fibra
+* Ella: 150 g yogur + 1/2 plátano + 1.5 bites. ~18 g prot | 6 g fibra
+* Él: 200 g yogur + 1 plátano + 2 bites. ~25 g prot | 8 g fibra
 
 ## Comida - trabajo, tupper grande micro
 

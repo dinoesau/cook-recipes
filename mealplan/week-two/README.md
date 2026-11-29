@@ -11,8 +11,8 @@ Meta diaria (1.6 g/kg): **Ella ~80-85 g prot / 42-48 g fibra | Él ~112-118 g pr
 3. **Falafel para congelador:** Procesar 200 g garbanzo remojado con cilantro, perejil, ajo y comino para congelar 18 bolitas de [falafel-garbanzo](../../recipes/lego-meals/falafel-garbanzo/README.md).
 4. **Arrocera + Air Fryer:** 4 tazas arroz blanco con caldo gelatinoso de pollo (refrigerar 24 h para RS3) + 1.25 kg papa en cubos con cáscara en Air Fryer.
 5. **Desayunos y Almuerzos en paralelo (Los Sheet-Pan Pancakes ya están en el freezer desde Sem 1):**
-   * Cuece 14 huevos duros al vapor en estufa (11 min): marina 6 como **Huevos *Ajitsuke*** (soya-ajo-vinagre) y reserva el resto para **Toast de huevo con chía**.
-   * Prepara **Whipped Requesón** (Chipotle-Limón y Tzatziki-Hierbas) + 12 [egg-bites-queso-clasicos](../../recipes/lego-meals/egg-bites-queso-clasicos/README.md) + 7 [cubos-smoothie-proteina](../../recipes/lego-meals/cubos-smoothie-proteina/README.md) + salsero de [crema-cilantro-mayo](../../recipes/lego-meals/crema-cilantro-mayo/README.md) (versión yogur) para los tuppers de oficina.
+   * Cuece **solo 6 huevos duros** al vapor en estufa (11 min — tope semanal 15 huevos): reserva 4 para el **Toast de huevo con chía** del martes y marina 2 como **Huevos *Ajitsuke*** (soya-ajo-vinagre).
+   * Prepara **Whipped Cottage-Garbanzo** (Chipotle-Limón y Tzatziki-Hierbas) + **salpicón frío de pollo al limón** para almuerzos + 7 [cubos-smoothie-proteina](../../recipes/lego-meals/cubos-smoothie-proteina/README.md) + salsero de [crema-cilantro-mayo](../../recipes/lego-meals/crema-cilantro-mayo/README.md) (versión yogur) para los tuppers de oficina.
 
 **Miércoles 35 min refill (Mie-Vie):**
 1. **Butter Chicken / Pollo con Garbanzos Masala en Instant Pot:** [pollo-garbanzos-masala](../../recipes/instant-pot/pollo-garbanzos-masala/README.md) / [butter-chicken](../../recipes/instant-pot/butter-chicken/README.md) (15 min Pressure, guardando huesos/piel para caldo y schmaltz) + **Dal rápido de lentejas al curry** ([sopa-lentejas-curry](../../recipes/lego-meals/sopa-lentejas-curry/README.md)) para la Base 50/50 india.
@@ -30,4 +30,4 @@ Meta diaria (1.6 g/kg): **Ella ~80-85 g prot / 42-48 g fibra | Él ~112-118 g pr
 * [Saturday](saturday/README.md) — desayuno **licuado de cubos smoothie con leche y avena (1 min)** | almuerzo **nachos de Air Fryer con chili y whipped requesón** | comida **bowl masala/chili sobras** | cena **fajitas de pollo/cerdo al sartén**
 * [Sunday](sunday/README.md) — desayuno **pudín overnight de chía, arroz/avena y fruta (0 min)** | almuerzo yogur + smoothie | comida **sopa de tortilla con maíz, caldo gelatinoso casero y pollo deshebrado** | cena egg bites + batch semana 3
 
-Ver [Shopping global (~$3,853 MXN/mes)](../shopping.md).
+Ver [Shopping global Walmart.com.mx ($2,985.90 MXN/mes)](../shopping.md).

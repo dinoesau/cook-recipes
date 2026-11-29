@@ -12,10 +12,10 @@ Base: [pancakes-proteicos-avena-requeson](../../../recipes/lego-meals/pancakes-p
 
 ## Almuerzo - trabajo, tupper chico frío
 
-**Huevo marinado *Ajitsuke*** de batch + *Whipped Requesón* Chipotle-Limón + zanahoria/manzana + cacahuate.
+**Huevo marinado *Ajitsuke*** de batch + *Whipped Requesón/Cottage* Chipotle-Limón + bastones de zanahoria + chía/linaza.
 
-* Ella: 1 huevo *Ajitsuke* + 60 g whipped requesón + 15 g cacahuate + verdura/fruta. ~17 g prot | 5 g fibra
-* Él: 2 huevos *Ajitsuke* + 80 g whipped requesón + 25 g cacahuate + verdura/fruta. ~25 g prot | 7 g fibra
+* Ella: 1 huevo *Ajitsuke* + 60 g whipped requesón + 1 cda chía/linaza + zanahoria. ~17 g prot | 5 g fibra
+* Él: 2 huevos *Ajitsuke* + 80 g whipped requesón + 1.5 cda chía/linaza + zanahoria. ~25 g prot | 7 g fibra
 
 ## Comida - trabajo, tupper grande micro (Cero pescado en oficina)
 
